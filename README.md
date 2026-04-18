@@ -18,3 +18,5 @@ I'm learning Kivy and recently completed a lesson on GridLayout. This mini-proje
 
 # Screenshot
 ![alt text](number-add.png "Screenshot")
+
+![alt text](added-nums.png "Screenshot of output")
