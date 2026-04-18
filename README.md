@@ -1,9 +1,20 @@
 # Number Add
-This is a very simple Python-Kivy project that takes two user inputed numbers and adds them together and shows them on the screen.
+A small Python + Kivy practice project that takes two user‑entered numbers, adds them together, and displays the result on screen.
 
 # Why did I make this? 
-I am learning how to use Kivy and have just went through a lesson plan on grid layout. This is my small project to reinforce that learning.
+I'm learning Kivy and recently completed a lesson on GridLayout. This mini-project reinforces those concepts by combining:
+* Labels
+* TextInputs
+* Buttons
+* GridLayout
+* Basic event handling
+* Simple error handling
+
+# Features
+* Add two numbers entered by the user
+* Handles empty inputs by treating them as zero
+* Displays errors for invalid (non-integer) input
+* Clears input fields after each calculation
 
 # Screenshot
-Inline-style: 
 ![alt text](number-add.png "Screenshot")
